@@ -2,6 +2,9 @@
 
 Notable changes per release. Rationale lives in [docs/DECISIONS.md](docs/DECISIONS.md).
 
+## 0.1.18 - 2026-12-21
+- Changed: put `gemini-helium` (GA 2026-12-18) at position 1 and dropped `gemini-3.8-flash`. Helium is Google's documented successor to Hydrogen, listed Free of charge on the Gemini API free tier for input and output, and `generateContent`-capable. Kept `gemini-4-hydrogen` at position 2 as the previous best free-tier model. Gemini Carbon and Neon are not on the Free tier. No newer stable free-tier Flash-Lite or Gemma was found. Shape is unchanged: two higher-tier general models + two Lite + Gemma, best-quality-first, all free-tier and `generateContent`-capable (D-035)
+
 ## 0.1.17 - 2026-11-23
 - Changed: put `gemini-4-hydrogen` (GA 2026-11-12) at position 1 and dropped `gemini-3.6-flash`. Hydrogen is Google's documented upgrade from 3.8 Flash, listed Free of charge on the Gemini API free tier for input and output, and `generateContent`-capable. Gemini 4 Neon, Carbon, and Argon are paid-tier only. No Gemini 4 Flash-Lite exists. Shape is unchanged: 2 Flash + 2 Lite + Gemma, best-quality-first, all free-tier and `generateContent`-capable (D-035)
 
